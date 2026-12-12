@@ -16,7 +16,7 @@ services:
   django_app:
     build:
       context: .
-    image: django_app
+    image: "ruchikaa1289/my-first-docker-image:latest"
     container_name: "django_cont"
     ports:
       - "8000:8000"
